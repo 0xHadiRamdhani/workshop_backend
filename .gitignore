@@ -40,3 +40,46 @@ yarn-error.log*
 **/*.log
 package-lock.json
 **/*.bun
+
+# Environment files
+.env
+.env.production
+.env.staging
+
+# SSL certificates
+ssl/
+*.pem
+*.key
+*.crt
+*.csr
+
+# Logs
+logs/
+*.log
+
+# Docker volumes
+data/
+sqlite_data/
+
+# Deployment artifacts
+deploy/
+backup/
+*.tar.gz
+*.zip
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+tmp/
+temp/
+.cache/
